@@ -1,0 +1,43 @@
+MAVEN_HOST = "gate.nodemaven.com"
+MAVEN_HTTP_PORT = 8080
+MAVEN_SOCKS_PORT = 1080
+MAVEN_FILTER = "medium"
+MAVEN_SID_LENGTH = 13
+MAVEN_EUROPE_COUNTRIES = (
+    "al",
+    "at",
+    "ba",
+    "be",
+    "bg",
+    "ch",
+    "cy",
+    "cz",
+    "de",
+    "dk",
+    "ee",
+    "es",
+    "fi",
+    "fr",
+    "gb",
+    "gr",
+    "hr",
+    "hu",
+    "ie",
+    "it",
+    "lt",
+    "lu",
+    "lv",
+    "md",
+    "mk",
+    "mt",
+    "nl",
+    "no",
+    "pl",
+    "pt",
+    "ro",
+    "rs",
+    "se",
+    "si",
+    "sk",
+    "ua",
+)

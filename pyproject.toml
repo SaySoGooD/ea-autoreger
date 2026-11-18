@@ -1,0 +1,22 @@
+[project]
+name = "ea-autoreger"
+version = "1.0.0"
+requires-python = ">=3.12"
+dependencies = [
+  "httpx[socks]>=0.28",
+  "dependency-injector>=4.48",
+  "pydantic-settings>=2.0",
+  "python-dotenv>=1.0",
+  "pandas>=2.2",
+  "openpyxl>=3.1",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.uv]
+package = true

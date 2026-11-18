@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+logs/
+data/emails.txt
+data/proxies.txt
+data/input_emails.csv
+data/result_emails.xlsx
+data/sessions/

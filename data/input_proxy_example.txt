@@ -1,0 +1,4 @@
+socks5://user:pass@203.0.113.10:1080 GE
+socks5h://user:pass@203.0.113.11:1080 US
+http://user:pass@203.0.113.12:8080 DE
+https://203.0.113.13:8443 FR

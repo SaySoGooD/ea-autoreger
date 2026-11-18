@@ -1,0 +1,13 @@
+.git
+.venv
+.env
+logs
+data
+__pycache__
+*.pyc
+*.egg-info
+src/*.egg-info
+README.md
+compose.yaml
+Dockerfile
+.dockerignore
